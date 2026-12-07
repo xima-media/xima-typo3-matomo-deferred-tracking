@@ -43,7 +43,7 @@ final class HttpClientFactoryTest extends TestCase
 
         $config = $this->getConfig((new HttpClientFactory($configuration))->create());
 
-        self::assertSame(1.0, $config['timeout']);
+        self::assertSame(2.0, $config['timeout']);
         self::assertSame(0.5, $config['connect_timeout']);
     }
 

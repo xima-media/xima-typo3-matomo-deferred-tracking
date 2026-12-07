@@ -1,5 +1,5 @@
 # cat=basic; type=string; label=Timeout: Total timeout of a tracking request in seconds
-timeout = 1
+timeout = 2
 
 # cat=basic; type=string; label=Connect timeout: Timeout for establishing the connection to Matomo in seconds
 connectTimeout = 0.5
