@@ -39,7 +39,7 @@ Extension settings (Admin Tools > Settings > Extension Configuration):
 
 | Setting | Default | |
 |---|---|---|
-| `timeout` | `1` | Total timeout of a tracking request in seconds |
+| `timeout` | `2` | Total timeout of a tracking request in seconds |
 | `connectTimeout` | `0.5` | Timeout for the connection in seconds |
 
 A hanging Matomo still keeps the PHP-FPM worker busy until the timeout, but only after the

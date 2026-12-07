@@ -37,7 +37,7 @@ final class HttpClientFactory
 
         return new Client([
             ...$options,
-            'timeout' => $this->getSeconds('timeout', 1.0),
+            'timeout' => $this->getSeconds('timeout', 2.0),
             'connect_timeout' => $this->getSeconds('connectTimeout', 0.5),
             // Let the tracker and the deferred client evaluate the status code themselves
             'http_errors' => false,
